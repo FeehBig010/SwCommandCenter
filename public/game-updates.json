@@ -1,9 +1,25 @@
 {
   "version": 1,
   "source": "WithHive / Com2uS",
-  "fetchedAt": "2026-11-30T03:23:50.519Z",
+  "fetchedAt": "2026-11-30T15:18:21.923Z",
   "partial": false,
   "items": [
+    {
+      "id": "https://www.withhive.com/notice/313/96951",
+      "url": "https://www.withhive.com/notice/313/96951",
+      "title": "[Summoners War] iOS Minimum Support System Requirement Modification Notice",
+      "category": "notice",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
+    },
+    {
+      "id": "https://www.withhive.com/notice/313/96947",
+      "url": "https://www.withhive.com/notice/313/96947",
+      "title": "[Summoners War] Update Error and Fix Patch Notice",
+      "category": "update",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
+    },
     {
       "id": "https://www.withhive.com/event/313/96912",
       "url": "https://www.withhive.com/event/313/96912",
@@ -467,14 +483,6 @@
       "category": "notice",
       "publishedAt": "2026-10-07T00:00:00.000Z",
       "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
-    },
-    {
-      "id": "https://www.withhive.com/event/313/95489",
-      "url": "https://www.withhive.com/event/313/95489",
-      "title": "October Hall of Heroes - [4★ Fire Black Tea Bunny]",
-      "category": "event",
-      "publishedAt": "2026-10-07T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261006/dccfbd97936a1e6a9d2a7133643d0a38.jpg"
     }
   ]
 }
