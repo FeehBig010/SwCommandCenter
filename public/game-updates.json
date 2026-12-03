@@ -1,9 +1,33 @@
 {
   "version": 1,
   "source": "WithHive / Com2uS",
-  "fetchedAt": "2026-12-02T04:21:57.373Z",
+  "fetchedAt": "2026-12-03T04:55:31.483Z",
   "partial": false,
   "items": [
+    {
+      "id": "https://www.withhive.com/notice/313/97023",
+      "url": "https://www.withhive.com/notice/313/97023",
+      "title": "[Summoners War] v9.4.2 Update Notice (iOS Only)",
+      "category": "update",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
+    },
+    {
+      "id": "https://www.withhive.com/event/313/97019",
+      "url": "https://www.withhive.com/event/313/97019",
+      "title": "Secret Dungeon for 3★ [Living Armor] (Water) Open!",
+      "category": "event",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261201/a08babea599079e58407414aef541a44.jpg"
+    },
+    {
+      "id": "https://www.withhive.com/event/313/97001",
+      "url": "https://www.withhive.com/event/313/97001",
+      "title": "Rune & Artifact Free Removal Event",
+      "category": "event",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/8066/20241002/dc5cef4eb85577bc7b88097d0b445b6a.jpg"
+    },
     {
       "id": "https://www.withhive.com/notice/313/96973",
       "url": "https://www.withhive.com/notice/313/96973",
@@ -459,30 +483,6 @@
       "category": "notice",
       "publishedAt": "2026-10-14T00:00:00.000Z",
       "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
-    },
-    {
-      "id": "https://www.withhive.com/notice/313/95604",
-      "url": "https://www.withhive.com/notice/313/95604",
-      "title": "[Summoners War] New Monster Preview [Cosmic Worm] (Modified)",
-      "category": "notice",
-      "publishedAt": "2026-10-12T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
-    },
-    {
-      "id": "https://www.withhive.com/notice/313/95588",
-      "url": "https://www.withhive.com/notice/313/95588",
-      "title": "[Summoners War] SWC2026 AMERICAS CUP Results Notice",
-      "category": "notice",
-      "publishedAt": "2026-10-11T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
-    },
-    {
-      "id": "https://www.withhive.com/event/313/95581",
-      "url": "https://www.withhive.com/event/313/95581",
-      "title": "Picked by SWC2026 Players! Nat 5 Monster Summon Event",
-      "category": "event",
-      "publishedAt": "2026-10-09T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261008/86244f04963b88298d12de46d88e6002.jpg"
     }
   ]
 }
