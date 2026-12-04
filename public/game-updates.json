@@ -1,9 +1,17 @@
 {
   "version": 1,
   "source": "WithHive / Com2uS",
-  "fetchedAt": "2026-12-03T04:55:31.483Z",
+  "fetchedAt": "2026-12-04T05:54:20.415Z",
   "partial": false,
   "items": [
+    {
+      "id": "https://www.withhive.com/notice/313/97033",
+      "url": "https://www.withhive.com/notice/313/97033",
+      "title": "[Summoners War] Additional Resource Download",
+      "category": "notice",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
+    },
     {
       "id": "https://www.withhive.com/notice/313/97023",
       "url": "https://www.withhive.com/notice/313/97023",
@@ -473,14 +481,6 @@
       "url": "https://www.withhive.com/notice/313/95691",
       "title": "[Summoners War] v9.3.6 Auto Update Notice",
       "category": "update",
-      "publishedAt": "2026-10-14T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
-    },
-    {
-      "id": "https://www.withhive.com/notice/313/95682",
-      "url": "https://www.withhive.com/notice/313/95682",
-      "title": "[Summoners War] SWC2026 ASIA-PACIFIC CUP Schedule Notice (Modified on Oct.14)",
-      "category": "notice",
       "publishedAt": "2026-10-14T00:00:00.000Z",
       "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
     }
