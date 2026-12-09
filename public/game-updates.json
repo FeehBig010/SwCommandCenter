@@ -1,9 +1,41 @@
 {
   "version": 1,
   "source": "WithHive / Com2uS",
-  "fetchedAt": "2026-12-09T00:42:44.187Z",
+  "fetchedAt": "2026-12-09T12:43:10.689Z",
   "partial": false,
   "items": [
+    {
+      "id": "https://www.withhive.com/notice/313/97240",
+      "url": "https://www.withhive.com/notice/313/97240",
+      "title": "[Summoners War] December Developer's Note",
+      "category": "developer",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1796715426852.png"
+    },
+    {
+      "id": "https://www.withhive.com/notice/313/97214",
+      "url": "https://www.withhive.com/notice/313/97214",
+      "title": "[Summoners War] Additional Resource Download",
+      "category": "notice",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1796715426852.png"
+    },
+    {
+      "id": "https://www.withhive.com/event/313/97204",
+      "url": "https://www.withhive.com/event/313/97204",
+      "title": "December Hall of Heroes - [4★ Dark Tomb Warden]",
+      "category": "event",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261208/0b853acbcf9b8a529ff04b008560fd1b.jpg"
+    },
+    {
+      "id": "https://www.withhive.com/notice/313/97198",
+      "url": "https://www.withhive.com/notice/313/97198",
+      "title": "[Summoners War] Payment Error Notice (iOS) (Fixed)",
+      "category": "notice",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1796715426852.png"
+    },
     {
       "id": "https://www.withhive.com/notice/313/97033",
       "url": "https://www.withhive.com/notice/313/97033",
@@ -449,38 +481,6 @@
       "url": "https://www.withhive.com/notice/313/95711",
       "title": "[Summoners War] Google Play Games on PC Payment Issue Notice (Resolved)",
       "category": "notice",
-      "publishedAt": "2026-10-14T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
-    },
-    {
-      "id": "https://www.withhive.com/event/313/95695",
-      "url": "https://www.withhive.com/event/313/95695",
-      "title": "New Monster Update Special Event",
-      "category": "event",
-      "publishedAt": "2026-10-14T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261013/b55e66ee7d5b91ccbe9d8ebc403e6a21.jpg"
-    },
-    {
-      "id": "https://www.withhive.com/event/313/95693",
-      "url": "https://www.withhive.com/event/313/95693",
-      "title": "Bonus Mystical Scroll Event",
-      "category": "event",
-      "publishedAt": "2026-10-14T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/10105/20241011/9be9fb7dfe892b44969961e497a4a18a.jpg"
-    },
-    {
-      "id": "https://www.withhive.com/notice/313/95692",
-      "url": "https://www.withhive.com/notice/313/95692",
-      "title": "[Summoners War] v9.3.6 Update Notice (Modified)",
-      "category": "update",
-      "publishedAt": "2026-10-14T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
-    },
-    {
-      "id": "https://www.withhive.com/notice/313/95691",
-      "url": "https://www.withhive.com/notice/313/95691",
-      "title": "[Summoners War] v9.3.6 Auto Update Notice",
-      "category": "update",
       "publishedAt": "2026-10-14T00:00:00.000Z",
       "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
     }
