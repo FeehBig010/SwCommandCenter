@@ -1,9 +1,25 @@
 {
   "version": 1,
   "source": "WithHive / Com2uS",
-  "fetchedAt": "2026-12-10T04:06:59.828Z",
+  "fetchedAt": "2026-12-11T10:11:19.133Z",
   "partial": false,
   "items": [
+    {
+      "id": "https://www.withhive.com/event/313/97294",
+      "url": "https://www.withhive.com/event/313/97294",
+      "title": "Goodbye 2026! December Gift Coupon Notice",
+      "category": "event",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/3262/20261210/7900d2ea19ec62d7855d8c3d480079a8.jpg"
+    },
+    {
+      "id": "https://www.withhive.com/notice/313/97293",
+      "url": "https://www.withhive.com/notice/313/97293",
+      "title": "[Summoners War] New Monster Preview [Starship Commando & Starship Operator]",
+      "category": "notice",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1796715426852.png"
+    },
     {
       "id": "https://www.withhive.com/notice/313/97240",
       "url": "https://www.withhive.com/notice/313/97240",
@@ -467,22 +483,6 @@
       "category": "event",
       "publishedAt": "2026-10-15T00:00:00.000Z",
       "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/12719/20251028/44421e11da56eb38faaa72d3ccd75827.jpg"
-    },
-    {
-      "id": "https://www.withhive.com/event/313/95732",
-      "url": "https://www.withhive.com/event/313/95732",
-      "title": "Secret Dungeon for 3★ [Minotauros] (Water) Open!",
-      "category": "event",
-      "publishedAt": "2026-10-15T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261014/9be0f4c40f0b5ab9d8786b877b3a74d9.jpg"
-    },
-    {
-      "id": "https://www.withhive.com/notice/313/95711",
-      "url": "https://www.withhive.com/notice/313/95711",
-      "title": "[Summoners War] Google Play Games on PC Payment Issue Notice (Resolved)",
-      "category": "notice",
-      "publishedAt": "2026-10-14T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
     }
   ]
 }
