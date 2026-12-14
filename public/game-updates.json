@@ -1,9 +1,57 @@
 {
   "version": 1,
   "source": "WithHive / Com2uS",
-  "fetchedAt": "2026-12-14T00:49:41.818Z",
+  "fetchedAt": "2026-12-14T15:35:37.724Z",
   "partial": false,
   "items": [
+    {
+      "id": "https://www.withhive.com/event/313/97332",
+      "url": "https://www.withhive.com/event/313/97332",
+      "title": "Official Web Shop Event: Get Up to 50% Bonus Diamonds",
+      "category": "event",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/3262/20261214/ad406cc1c32d7b686f951287958e3a7b.jpg"
+    },
+    {
+      "id": "https://www.withhive.com/event/313/97330",
+      "url": "https://www.withhive.com/event/313/97330",
+      "title": "Special Gifts! Holiday Box Crafting Event",
+      "category": "event",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261210/11bec42aa246ca94366ab562fcdcc787.jpg"
+    },
+    {
+      "id": "https://www.withhive.com/event/313/97321",
+      "url": "https://www.withhive.com/event/313/97321",
+      "title": "Bonus Mystical Scroll Event",
+      "category": "event",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/10105/20241011/9be9fb7dfe892b44969961e497a4a18a.jpg"
+    },
+    {
+      "id": "https://www.withhive.com/event/313/97319",
+      "url": "https://www.withhive.com/event/313/97319",
+      "title": "New Monster Update Special Event",
+      "category": "event",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261209/fc71736af643fa6ec5b0acf96459c803.jpg"
+    },
+    {
+      "id": "https://www.withhive.com/notice/313/97318",
+      "url": "https://www.withhive.com/notice/313/97318",
+      "title": "[Summoners War] v9.4.3 Update Notice (Modified)",
+      "category": "update",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1796715426852.png"
+    },
+    {
+      "id": "https://www.withhive.com/notice/313/97317",
+      "url": "https://www.withhive.com/notice/313/97317",
+      "title": "[Summoners War] v9.4.3 Auto Update Notice",
+      "category": "update",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1796715426852.png"
+    },
     {
       "id": "https://www.withhive.com/event/313/97294",
       "url": "https://www.withhive.com/event/313/97294",
@@ -435,54 +483,6 @@
       "category": "event",
       "publishedAt": "2026-10-23T00:00:00.000Z",
       "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261023/4b3cc6e0ad9c1e5d96f151cc2429ab20.jpg"
-    },
-    {
-      "id": "https://www.withhive.com/notice/313/95918",
-      "url": "https://www.withhive.com/notice/313/95918",
-      "title": "[Summoners War] Daylight Saving Time End (Global/Europe Servers) and World Guild Battle Open Time Change Notice",
-      "category": "notice",
-      "publishedAt": "2026-10-23T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
-    },
-    {
-      "id": "https://www.withhive.com/event/313/95887",
-      "url": "https://www.withhive.com/event/313/95887",
-      "title": "[Trial of Ascension] Free Entrance Event!",
-      "category": "event",
-      "publishedAt": "2026-10-22T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/4677/20250124/d0157f83ff9514eb1b5e1c6387050efb.jpg"
-    },
-    {
-      "id": "https://www.withhive.com/event/313/95886",
-      "url": "https://www.withhive.com/event/313/95886",
-      "title": "Daily Free [Magic Shop Refresh & Ancient/High Rune Crafting] Event",
-      "category": "event",
-      "publishedAt": "2026-10-22T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/8067/20251126/3e10aa81ff64665818cffdc7602ae073.jpg"
-    },
-    {
-      "id": "https://www.withhive.com/notice/313/95783",
-      "url": "https://www.withhive.com/notice/313/95783",
-      "title": "[Summoners War] SWC2026 ASIA-PACIFIC CUP Results",
-      "category": "notice",
-      "publishedAt": "2026-10-17T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
-    },
-    {
-      "id": "https://www.withhive.com/notice/313/95750",
-      "url": "https://www.withhive.com/notice/313/95750",
-      "title": "[Summoners War] v9.3.7 Update Notice (Google Play Only)",
-      "category": "update",
-      "publishedAt": "2026-10-15T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
-    },
-    {
-      "id": "https://www.withhive.com/event/313/95733",
-      "url": "https://www.withhive.com/event/313/95733",
-      "title": "Angelmon/Rainbowmon/Devilmon/Mana Stone Dungeon Open!",
-      "category": "event",
-      "publishedAt": "2026-10-15T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/12719/20251028/44421e11da56eb38faaa72d3ccd75827.jpg"
     }
   ]
 }
