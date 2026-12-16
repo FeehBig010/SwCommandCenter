@@ -1,9 +1,25 @@
 {
   "version": 1,
   "source": "WithHive / Com2uS",
-  "fetchedAt": "2026-12-14T15:35:37.724Z",
+  "fetchedAt": "2026-12-16T06:31:42.630Z",
   "partial": false,
   "items": [
+    {
+      "id": "https://www.withhive.com/notice/313/97409",
+      "url": "https://www.withhive.com/notice/313/97409",
+      "title": "[Summoners War] World Arena Season 39 Legend Tournament Live Streaming Notice",
+      "category": "notice",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1796715426852.png"
+    },
+    {
+      "id": "https://www.withhive.com/notice/313/97401",
+      "url": "https://www.withhive.com/notice/313/97401",
+      "title": "[COM2US] December System Maintenance Notice",
+      "category": "notice",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hiveweb/2026062901/static/img/game/appicon_c2_new.png"
+    },
     {
       "id": "https://www.withhive.com/event/313/97332",
       "url": "https://www.withhive.com/event/313/97332",
@@ -467,22 +483,6 @@
       "category": "notice",
       "publishedAt": "2026-10-27T00:00:00.000Z",
       "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hiveweb/2026062901/static/img/game/appicon_c2_new.png"
-    },
-    {
-      "id": "https://www.withhive.com/notice/313/95960",
-      "url": "https://www.withhive.com/notice/313/95960",
-      "title": "[Summoners War] SWC2026 WORLD FINALS Limited Rewards Advance Notice",
-      "category": "notice",
-      "publishedAt": "2026-10-26T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
-    },
-    {
-      "id": "https://www.withhive.com/event/313/95920",
-      "url": "https://www.withhive.com/event/313/95920",
-      "title": "Complete Missions! Halloween Gift Box Event",
-      "category": "event",
-      "publishedAt": "2026-10-23T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261023/4b3cc6e0ad9c1e5d96f151cc2429ab20.jpg"
     }
   ]
 }
