@@ -1,9 +1,25 @@
 {
   "version": 1,
   "source": "WithHive / Com2uS",
-  "fetchedAt": "2026-12-16T23:59:49.593Z",
+  "fetchedAt": "2026-12-17T05:44:36.919Z",
   "partial": false,
   "items": [
+    {
+      "id": "https://www.withhive.com/event/313/97446",
+      "url": "https://www.withhive.com/event/313/97446",
+      "title": "Angelmon/Rainbowmon/Devilmon/Mana Stone Dungeon Open!",
+      "category": "event",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/12719/20251028/44421e11da56eb38faaa72d3ccd75827.jpg"
+    },
+    {
+      "id": "https://www.withhive.com/event/313/97445",
+      "url": "https://www.withhive.com/event/313/97445",
+      "title": "Secret Dungeon for 3★ [Lizardman] (Fire) Open!",
+      "category": "event",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261214/20c93e9c8b56e2c46596b42dc39793a5.jpg"
+    },
     {
       "id": "https://www.withhive.com/notice/313/97409",
       "url": "https://www.withhive.com/notice/313/97409",
@@ -467,22 +483,6 @@
       "category": "update",
       "publishedAt": "2026-10-28T00:00:00.000Z",
       "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
-    },
-    {
-      "id": "https://www.withhive.com/notice/313/96033",
-      "url": "https://www.withhive.com/notice/313/96033",
-      "title": "[Summoners War] [World Arena] Challenge Battle Monster Details Notice",
-      "category": "notice",
-      "publishedAt": "2026-10-28T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
-    },
-    {
-      "id": "https://www.withhive.com/notice/313/95971",
-      "url": "https://www.withhive.com/notice/313/95971",
-      "title": "[COM2US] October System Maintenance Notice",
-      "category": "notice",
-      "publishedAt": "2026-10-27T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hiveweb/2026062901/static/img/game/appicon_c2_new.png"
     }
   ]
 }
