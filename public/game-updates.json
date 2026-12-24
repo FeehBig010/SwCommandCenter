@@ -1,9 +1,25 @@
 {
   "version": 1,
   "source": "WithHive / Com2uS",
-  "fetchedAt": "2026-12-24T02:33:55.500Z",
+  "fetchedAt": "2026-12-24T10:12:32.876Z",
   "partial": false,
   "items": [
+    {
+      "id": "https://www.withhive.com/event/313/97666",
+      "url": "https://www.withhive.com/event/313/97666",
+      "title": "[Trial of Ascension] Free Entrance Event!",
+      "category": "event",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/4677/20250124/d0157f83ff9514eb1b5e1c6387050efb.jpg"
+    },
+    {
+      "id": "https://www.withhive.com/event/313/97665",
+      "url": "https://www.withhive.com/event/313/97665",
+      "title": "Daily Free [Magic Shop Refresh & Ancient/High Rune Crafting] Event",
+      "category": "event",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/8067/20251126/3e10aa81ff64665818cffdc7602ae073.jpg"
+    },
     {
       "id": "https://www.withhive.com/event/313/97642",
       "url": "https://www.withhive.com/event/313/97642",
@@ -467,22 +483,6 @@
       "category": "event",
       "publishedAt": "2026-10-30T00:00:00.000Z",
       "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261029/0e213bc31febf49368590a6b8d74fadf.jpg"
-    },
-    {
-      "id": "https://www.withhive.com/event/313/96124",
-      "url": "https://www.withhive.com/event/313/96124",
-      "title": "[World Boss Play Mission] Halloween Guerrilla Event",
-      "category": "event",
-      "publishedAt": "2026-10-29T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261029/5f6fe3a9f5c442067d53fd6af9b75c2a.jpg"
-    },
-    {
-      "id": "https://www.withhive.com/event/313/96036",
-      "url": "https://www.withhive.com/event/313/96036",
-      "title": "Reach Higher Goals! World Arena Mission Event",
-      "category": "event",
-      "publishedAt": "2026-10-28T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261021/9c6c5f67354a6cac10db1f94e0a11011.jpg"
     }
   ]
 }
