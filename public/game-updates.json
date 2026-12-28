@@ -1,9 +1,17 @@
 {
   "version": 1,
   "source": "WithHive / Com2uS",
-  "fetchedAt": "2026-12-27T23:48:02.740Z",
+  "fetchedAt": "2026-12-28T06:14:14.866Z",
   "partial": false,
   "items": [
+    {
+      "id": "https://www.withhive.com/event/313/97703",
+      "url": "https://www.withhive.com/event/313/97703",
+      "title": "Almost 2027! Year-End Gift Coupon Notice",
+      "category": "event",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261224/f651fc20628f51fb60029e270797fdb7.jpg"
+    },
     {
       "id": "https://www.withhive.com/event/313/97693",
       "url": "https://www.withhive.com/event/313/97693",
@@ -475,14 +483,6 @@
       "category": "event",
       "publishedAt": "2026-10-30T00:00:00.000Z",
       "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261030/fa7dd31147b9b2fae6e496130e37621b.jpg"
-    },
-    {
-      "id": "https://www.withhive.com/event/313/96142",
-      "url": "https://www.withhive.com/event/313/96142",
-      "title": "SWC2026 WORLD FINALS Special! Player Support Event",
-      "category": "event",
-      "publishedAt": "2026-10-30T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261030/b98e455613fee38f91949dd3098964e6.jpg"
     }
   ]
 }
