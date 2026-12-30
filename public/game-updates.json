@@ -1,9 +1,17 @@
 {
   "version": 1,
   "source": "WithHive / Com2uS",
-  "fetchedAt": "2026-12-29T22:41:50.111Z",
+  "fetchedAt": "2026-12-30T03:29:47.922Z",
   "partial": false,
   "items": [
+    {
+      "id": "https://www.withhive.com/event/313/97773",
+      "url": "https://www.withhive.com/event/313/97773",
+      "title": "Rune & Artifact Free Removal Event",
+      "category": "event",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/8066/20241002/dc5cef4eb85577bc7b88097d0b445b6a.jpg"
+    },
     {
       "id": "https://www.withhive.com/event/313/97703",
       "url": "https://www.withhive.com/event/313/97703",
@@ -475,14 +483,6 @@
       "category": "notice",
       "publishedAt": "2026-11-01T00:00:00.000Z",
       "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
-    },
-    {
-      "id": "https://www.withhive.com/event/313/96143",
-      "url": "https://www.withhive.com/event/313/96143",
-      "title": "SWC2026 WORLD FINALS Prediction Event",
-      "category": "event",
-      "publishedAt": "2026-10-30T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261030/fa7dd31147b9b2fae6e496130e37621b.jpg"
     }
   ]
 }
