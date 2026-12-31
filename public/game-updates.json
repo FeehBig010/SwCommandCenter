@@ -1,9 +1,25 @@
 {
   "version": 1,
   "source": "WithHive / Com2uS",
-  "fetchedAt": "2026-12-31T01:00:21.161Z",
+  "fetchedAt": "2026-12-31T07:55:29.419Z",
   "partial": false,
   "items": [
+    {
+      "id": "https://www.withhive.com/event/313/97850",
+      "url": "https://www.withhive.com/event/313/97850",
+      "title": "New Year's Thank You Gift Notice",
+      "category": "event",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261229/a36ce68af2efc2672be972f4ad61ec9f.jpg"
+    },
+    {
+      "id": "https://www.withhive.com/event/313/97839",
+      "url": "https://www.withhive.com/event/313/97839",
+      "title": "Secret Dungeon for 3★ [Mystic Witch] (Wind) Open!",
+      "category": "event",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261230/1dfab4112e149b85d1a8be46b3ee94ef.jpg"
+    },
     {
       "id": "https://www.withhive.com/event/313/97814",
       "url": "https://www.withhive.com/event/313/97814",
@@ -467,22 +483,6 @@
       "category": "event",
       "publishedAt": "2026-11-07T00:00:00.000Z",
       "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261105/2ba2ea93f7cdf2af0905f0c745a1cdd7.jpg"
-    },
-    {
-      "id": "https://www.withhive.com/notice/313/96317",
-      "url": "https://www.withhive.com/notice/313/96317",
-      "title": "[Summoners War] v9.3.9 Update Notice (Modified)",
-      "category": "update",
-      "publishedAt": "2026-11-07T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
-    },
-    {
-      "id": "https://www.withhive.com/notice/313/96316",
-      "url": "https://www.withhive.com/notice/313/96316",
-      "title": "[Summoners War] v9.3.9 Auto Update Notice",
-      "category": "update",
-      "publishedAt": "2026-11-07T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
     }
   ]
 }
