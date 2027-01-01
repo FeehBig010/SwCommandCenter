@@ -1,9 +1,17 @@
 {
   "version": 1,
   "source": "WithHive / Com2uS",
-  "fetchedAt": "2026-12-31T22:39:45.100Z",
+  "fetchedAt": "2027-01-01T03:46:00.862Z",
   "partial": false,
   "items": [
+    {
+      "id": "https://www.withhive.com/notice/313/97866",
+      "url": "https://www.withhive.com/notice/313/97866",
+      "title": "[Summoners War] World Arena Season 40 Notice",
+      "category": "notice",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1796715426852.png"
+    },
     {
       "id": "https://www.withhive.com/event/313/97850",
       "url": "https://www.withhive.com/event/313/97850",
@@ -475,14 +483,6 @@
       "category": "notice",
       "publishedAt": "2026-11-09T00:00:00.000Z",
       "thumbnail": "https://hive-fn.qpyou.cn/hubweb/gmnotice/appcenter/production/1781229885441.png"
-    },
-    {
-      "id": "https://www.withhive.com/event/313/96318",
-      "url": "https://www.withhive.com/event/313/96318",
-      "title": "Dimension Arena Update Special Event",
-      "category": "event",
-      "publishedAt": "2026-11-07T00:00:00.000Z",
-      "thumbnail": "https://hive-fn.qpyou.cn/hubweb/hive_img/A/B/14123/20261105/2ba2ea93f7cdf2af0905f0c745a1cdd7.jpg"
     }
   ]
 }
